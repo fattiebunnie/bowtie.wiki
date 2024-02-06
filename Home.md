@@ -1,2 +1,2 @@
 Welcome to the bowtie wiki!
-[new page](page 1)
+[[new page|page 1]]
